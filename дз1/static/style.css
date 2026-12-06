@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;      /* центрируем всё */
+    padding-top: 50px;
+}
+
+h1 {
+    font-family: Georgia, serif;  /* другой шрифт */
+    font-size: 3rem;
+}
+
+p {
+    font-size: 1.2rem;        /* другой размер */
+}
